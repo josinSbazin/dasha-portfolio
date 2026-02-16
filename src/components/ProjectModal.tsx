@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Project } from "@/data/projects";
 
@@ -41,10 +42,19 @@ export default function ProjectModal({ project, onClose }: Props) {
       >
         {/* Project Image Area */}
         <div className="relative w-full aspect-[16/9] overflow-hidden rounded-t-2xl">
-          <div
-            className={`absolute inset-0 bg-gradient-to-br ${project.gradient}`}
-          />
-          <div className="absolute inset-0 opacity-10 mix-blend-overlay bg-[url('data:image/svg+xml;charset=utf-8,%3Csvg%20viewBox%3D%220%200%20256%20256%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.9%22%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url(%23n)%22%2F%3E%3C%2Fsvg%3E')]" />
+          {project.image ? (
+            <Image
+              src={project.image}
+              alt={project.title}
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 800px"
+            />
+          ) : (
+            <div
+              className={`absolute inset-0 bg-gradient-to-br ${project.gradient}`}
+            />
+          )}
 
           {/* Close button */}
           <button
