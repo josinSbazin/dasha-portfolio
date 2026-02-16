@@ -4,8 +4,6 @@ import AnimatedSection from "./AnimatedSection";
 
 const skills = [
   "Брендинг",
-  "Веб-дизайн",
-  "UI/UX",
   "Айдентика",
   "Арт-дирекшн",
   "Типографика",
@@ -18,13 +16,13 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Visual placeholder */}
           <AnimatedSection>
-            <div className="aspect-[3/4] rounded-2xl bg-gradient-to-br from-[#1A1520] via-[#130F18] to-[#0F0D12] relative overflow-hidden">
-              <div className="absolute inset-0 bg-[#C8A87C]/[0.03]" />
-              <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-gradient-to-t from-[#C8A87C]/[0.06] to-transparent" />
+            <div className="aspect-[4/5] rounded-2xl bg-gradient-to-br from-[#1A1520] via-[#130F18] to-[#0F0D12] relative overflow-hidden">
+              <div className="absolute inset-0 bg-[#FFD400]/[0.03]" />
+              <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-gradient-to-t from-[#FFD400]/[0.06] to-transparent" />
               {/* Decorative line */}
-              <div className="absolute top-8 left-8 right-8 bottom-8 border border-[#C8A87C]/10 rounded-lg" />
+              <div className="absolute top-8 left-8 right-8 bottom-8 border border-[#FFD400]/10 rounded-lg" />
               <div className="absolute inset-0 flex items-center justify-center">
-                <span className="font-[family-name:var(--font-playfair-display)] text-[#C8A87C]/20 text-[120px] md:text-[160px] select-none">
+                <span className="font-[family-name:var(--font-playfair-display)] text-[#FFD400]/20 text-[120px] md:text-[160px] select-none">
                   D
                 </span>
               </div>
@@ -34,7 +32,7 @@ export default function About() {
           {/* Text content */}
           <div>
             <AnimatedSection delay={0.1}>
-              <p className="text-[#C8A87C] text-sm tracking-[0.3em] uppercase mb-4">
+              <p className="text-[#FFD400] text-sm tracking-[0.3em] uppercase mb-4">
                 Обо мне
               </p>
               <h2 className="font-[family-name:var(--font-playfair-display)] text-4xl md:text-5xl text-[#F5F0EB] mb-8 leading-[1.15]">
@@ -75,7 +73,7 @@ export default function About() {
                 {skills.map((skill) => (
                   <span
                     key={skill}
-                    className="px-4 py-2 border border-[#252525] rounded-full text-sm text-[#8A8580] hover:text-[#C8A87C] hover:border-[#C8A87C]/40 transition-colors duration-300 cursor-default"
+                    className="px-4 py-2 border border-[#252525] rounded-full text-sm text-[#8A8580] hover:text-[#FFD400] hover:border-[#FFD400]/40 transition-colors duration-300 cursor-default"
                   >
                     {skill}
                   </span>

@@ -66,7 +66,7 @@ export default function ProjectModal({ project, onClose }: Props) {
 
         {/* Content */}
         <div className="p-8 md:p-12">
-          <span className="text-[#C8A87C] text-xs tracking-[0.3em] uppercase">
+          <span className="text-[#FFD400] text-xs tracking-[0.3em] uppercase">
             {project.category}
           </span>
           <h2 className="font-[family-name:var(--font-playfair-display)] text-3xl md:text-5xl text-[#F5F0EB] mt-3 mb-6">
@@ -79,7 +79,7 @@ export default function ProjectModal({ project, onClose }: Props) {
 
           <div className="grid md:grid-cols-3 gap-8 pt-8 border-t border-[#252525]">
             <div>
-              <h3 className="text-[#C8A87C] text-xs tracking-[0.25em] uppercase mb-3">
+              <h3 className="text-[#FFD400] text-xs tracking-[0.25em] uppercase mb-3">
                 Идея
               </h3>
               <p className="text-[#8A8580] text-sm leading-relaxed">
@@ -87,7 +87,7 @@ export default function ProjectModal({ project, onClose }: Props) {
               </p>
             </div>
             <div>
-              <h3 className="text-[#C8A87C] text-xs tracking-[0.25em] uppercase mb-3">
+              <h3 className="text-[#FFD400] text-xs tracking-[0.25em] uppercase mb-3">
                 Задача
               </h3>
               <p className="text-[#8A8580] text-sm leading-relaxed">
@@ -95,7 +95,7 @@ export default function ProjectModal({ project, onClose }: Props) {
               </p>
             </div>
             <div>
-              <h3 className="text-[#C8A87C] text-xs tracking-[0.25em] uppercase mb-3">
+              <h3 className="text-[#FFD400] text-xs tracking-[0.25em] uppercase mb-3">
                 Результат
               </h3>
               <p className="text-[#8A8580] text-sm leading-relaxed">

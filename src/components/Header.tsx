@@ -104,7 +104,7 @@ export default function Header() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1 + i * 0.1 }}
-                className="font-[family-name:var(--font-playfair-display)] text-[#F5F0EB] text-3xl hover:text-[#C8A87C] transition-colors"
+                className="font-[family-name:var(--font-playfair-display)] text-[#F5F0EB] text-3xl hover:text-[#FF0059] transition-colors"
               >
                 {link.label}
               </motion.a>

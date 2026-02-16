@@ -7,7 +7,7 @@ export default function Footer() {
         </p>
         <a
           href="#"
-          className="text-[#8A8580] hover:text-[#C8A87C] text-sm transition-colors duration-300"
+          className="text-[#8A8580] hover:text-[#FFD400] text-sm transition-colors duration-300"
         >
           Наверх &uarr;
         </a>

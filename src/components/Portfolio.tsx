@@ -13,7 +13,7 @@ export default function Portfolio() {
     <section id="portfolio" className="py-24 md:py-32 px-6">
       <div className="max-w-7xl mx-auto">
         <AnimatedSection>
-          <p className="text-[#C8A87C] text-sm tracking-[0.3em] uppercase mb-4">
+          <p className="text-[#FFD400] text-sm tracking-[0.3em] uppercase mb-4">
             Портфолио
           </p>
           <h2 className="font-[family-name:var(--font-playfair-display)] text-4xl md:text-6xl text-[#F5F0EB] mb-16">
@@ -54,7 +54,7 @@ export default function Portfolio() {
 
                 {/* Hover content */}
                 <div className="absolute inset-0 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
-                  <span className="text-[#C8A87C] text-xs tracking-[0.25em] uppercase mb-3">
+                  <span className="text-[#FFD400] text-xs tracking-[0.25em] uppercase mb-3">
                     {project.category}
                   </span>
                   <h3 className="font-[family-name:var(--font-playfair-display)] text-3xl text-[#F5F0EB]">

@@ -31,7 +31,7 @@ export default function Contact() {
           {/* Left — info */}
           <div>
             <AnimatedSection>
-              <p className="text-[#C8A87C] text-sm tracking-[0.3em] uppercase mb-4">
+              <p className="text-[#FFD400] text-sm tracking-[0.3em] uppercase mb-4">
                 Контакты
               </p>
               <h2 className="font-[family-name:var(--font-playfair-display)] text-4xl md:text-5xl lg:text-6xl text-[#F5F0EB] mb-8 leading-[1.1]">
@@ -51,7 +51,7 @@ export default function Contact() {
             <AnimatedSection delay={0.2}>
               <a
                 href="mailto:hello@dasha.design"
-                className="inline-block font-[family-name:var(--font-playfair-display)] text-[#F5F0EB] text-2xl md:text-3xl hover:text-[#C8A87C] transition-colors duration-300"
+                className="inline-block font-[family-name:var(--font-playfair-display)] text-[#F5F0EB] text-2xl md:text-3xl hover:text-[#FF0059] transition-colors duration-300"
               >
                 hello@dasha.design
               </a>
@@ -61,7 +61,7 @@ export default function Contact() {
                   <a
                     key={social.name}
                     href={social.href}
-                    className="text-[#8A8580] hover:text-[#C8A87C] transition-colors duration-300 text-sm tracking-[0.1em]"
+                    className="text-[#8A8580] hover:text-[#FF0059] transition-colors duration-300 text-sm tracking-[0.1em]"
                   >
                     {social.name}
                   </a>
@@ -82,7 +82,7 @@ export default function Contact() {
                   onChange={(e) =>
                     setFormData({ ...formData, name: e.target.value })
                   }
-                  className="w-full bg-transparent border-b border-[#252525] py-4 text-[#F5F0EB] placeholder:text-[#8A8580]/40 focus:border-[#C8A87C] focus:outline-none transition-colors duration-300"
+                  className="w-full bg-transparent border-b border-[#252525] py-4 text-[#F5F0EB] placeholder:text-[#8A8580]/40 focus:border-[#FFD400] focus:outline-none transition-colors duration-300"
                 />
               </div>
               <div>
@@ -94,7 +94,7 @@ export default function Contact() {
                   onChange={(e) =>
                     setFormData({ ...formData, email: e.target.value })
                   }
-                  className="w-full bg-transparent border-b border-[#252525] py-4 text-[#F5F0EB] placeholder:text-[#8A8580]/40 focus:border-[#C8A87C] focus:outline-none transition-colors duration-300"
+                  className="w-full bg-transparent border-b border-[#252525] py-4 text-[#F5F0EB] placeholder:text-[#8A8580]/40 focus:border-[#FFD400] focus:outline-none transition-colors duration-300"
                 />
               </div>
               <div>
@@ -106,7 +106,7 @@ export default function Contact() {
                   onChange={(e) =>
                     setFormData({ ...formData, message: e.target.value })
                   }
-                  className="w-full bg-transparent border-b border-[#252525] py-4 text-[#F5F0EB] placeholder:text-[#8A8580]/40 focus:border-[#C8A87C] focus:outline-none transition-colors duration-300 resize-none"
+                  className="w-full bg-transparent border-b border-[#252525] py-4 text-[#F5F0EB] placeholder:text-[#8A8580]/40 focus:border-[#FFD400] focus:outline-none transition-colors duration-300 resize-none"
                 />
               </div>
 
@@ -114,7 +114,7 @@ export default function Contact() {
                 type="submit"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="mt-2 px-10 py-4 border border-[#C8A87C] text-[#C8A87C] hover:bg-[#C8A87C] hover:text-[#0C0C0C] transition-all duration-300 tracking-[0.2em] uppercase text-sm font-medium"
+                className="mt-2 px-10 py-4 border border-[#FF0059] text-[#FF0059] hover:bg-[#FF0059] hover:text-[#F5F0EB] transition-all duration-300 tracking-[0.2em] uppercase text-sm font-medium"
               >
                 {submitted ? "Отправлено!" : "Отправить"}
               </motion.button>
